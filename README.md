@@ -1,12 +1,14 @@
 # browserbox-action
 
+BrowserBox is a remote browser isolation platform for security teams and organizations needing controlled web access. A 7-day evaluation costs $20 per seat with ID verification; validated organizations can apply for a free 14-day evaluation. [Choose an evaluation](https://browserbox.io/go/gh-bbx-action?to=evaluate).
+
 Launch [BrowserBox](https://github.com/BrowserBox/BrowserBox) on a GitHub Actions runner and get back a usable login link.
 
 This action is a thin wrapper around the existing BrowserBox CLI flows. It installs BrowserBox from [browserbox.io](https://browserbox.io), applies your license key, starts the service, and returns the resulting URL as an action output.
 
 **Ephemeral Remote Browser:** This action allows you to run BrowserBox on GitHub runner infrastructure and get a public login link using `cf-run`, providing you with an ephemeral remote browser.
 
-BrowserBox requires a valid license key. You can get one at [browserbox.io](https://browserbox.io).
+BrowserBox requires a valid license key.
 
 On runners, the action defaults to a minimal runtime footprint:
 
