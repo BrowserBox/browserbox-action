@@ -1,6 +1,6 @@
 # browserbox-action
 
-BrowserBox is a remote browser isolation platform for security teams and organizations needing controlled web access. A 7-day evaluation costs $20 per seat with ID verification; validated organizations can apply for a free 14-day evaluation. [Choose an evaluation](https://browserbox.io/go/gh-bbx-action?to=evaluate).
+BrowserBox is a remote browser isolation platform for security teams and organizations needing controlled web access. A 7-day evaluation costs $20 per seat with ID verification; validated organizations can apply for a free 14-day evaluation. [Choose an evaluation](https://browserbox.io/go/gh-browserbox-action-readme?to=evaluate).
 
 Launch [BrowserBox](https://github.com/BrowserBox/BrowserBox) on a GitHub Actions runner and get back a usable login link.
 
