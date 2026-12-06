@@ -1,6 +1,6 @@
 # browserbox-action
 
-BrowserBox is a remote browser isolation platform for security teams and organizations needing controlled web access. A 7-day evaluation costs $20 per seat with ID verification; validated organizations can apply for a free 14-day evaluation. [Choose an evaluation](https://browserbox.io/go/gh-browserbox-action-readme?to=evaluate).
+BrowserBox is a self-hosted remote browser: Chromium runs on machines you operate and streams to any modern browser. A commercial license is $119 per seat per year, from one seat (Non-Commercial: $49 per seat, 25-seat minimum). Evaluate first: free for 14 days for organizations (2 concurrent sessions), $5 for 14 days with a company email domain, or $20 per seat for 7 days on any email, refunded after your commercial license payment succeeds. [Choose an evaluation](https://browserbox.io/go/gh-browserbox-action-readme?to=evaluate).
 
 Launch [BrowserBox](https://github.com/BrowserBox/BrowserBox) on a GitHub Actions runner and get back a usable login link.
 
