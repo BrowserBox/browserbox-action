@@ -84,7 +84,7 @@ Useful for automated testing where subsequent steps interact with the browser vi
 
 | Input | Required | Default | Notes |
 | --- | --- | --- | --- |
-| `license-key` | Yes | none | BrowserBox license key from [browserbox.io](https://browserbox.io) |
+| `license-key` | Yes | none | BrowserBox license key ([get one](https://browserbox.io/go/gh-browserbox-action-readme-inputs?to=truenas)) |
 | `tunnel` | No | `cloudflare` | `none`, `cloudflare`, or `tor` |
 | `timeout` | No | `30` | Maximum run time in minutes (max 150) |
 | `port` | No | `8080` | Main BrowserBox service port |
@@ -108,7 +108,7 @@ Useful for automated testing where subsequent steps interact with the browser vi
 ## Documentation
 
 - Main BrowserBox project: [github.com/BrowserBox/BrowserBox](https://github.com/BrowserBox/BrowserBox)
-- BrowserBox website and licensing: [browserbox.io](https://browserbox.io)
+- BrowserBox licensing: [evaluate or buy](https://browserbox.io/go/gh-browserbox-action-readme-links?to=evaluate)
 - Additional examples: [docs/usage.md](docs/usage.md)
 
 ## Limitations
@@ -118,4 +118,4 @@ Useful for automated testing where subsequent steps interact with the browser vi
 
 ## License
 
-This repository does not grant any license to BrowserBox itself. BrowserBox usage requires a valid license key from [browserbox.io](https://browserbox.io).
+This repository does not grant any license to BrowserBox itself. BrowserBox usage requires a valid license key ([get one](https://browserbox.io/go/gh-browserbox-action-readme-notice?to=truenas)).
