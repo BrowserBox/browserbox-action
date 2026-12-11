@@ -1,6 +1,6 @@
 # browserbox-action
 
-**Setting up this action and need a key?** BrowserBox will not start without one. Commercial is $119/seat/year. To try it first: $20/seat for 7 days with any email (refunded when you buy), or $5 for 14 days with a company domain. [**Get your product key**](https://browserbox.io/go/gh-browserbox-action-readme-key?to=truenas)
+**Setting up this action and need a key?** [**Get your product key**](https://browserbox.io/go/gh-browserbox-action-readme-key?to=truenas). BrowserBox will not start without one. Commercial is $119/seat/year. To try it first: $20/seat for 7 days with any email (refunded when you buy), or $5 for 14 days with a company domain.
 
 Launch [BrowserBox](https://github.com/BrowserBox/BrowserBox) on a GitHub Actions runner and get back a usable login link.
 
