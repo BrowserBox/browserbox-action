@@ -1,6 +1,6 @@
 # browserbox-action
 
-BrowserBox is a self-hosted remote browser: Chromium runs on machines you operate and streams to any modern browser. A commercial license is $119 per seat per year, from one seat (Non-Commercial: $49 per seat, 25-seat minimum). Evaluate first: free for 14 days for organizations (2 concurrent sessions), $5 for 14 days with a company email domain, or $20 per seat for 7 days on any email, refunded after your commercial license payment succeeds. [Choose an evaluation](https://browserbox.io/go/gh-browserbox-action-readme?to=evaluate).
+**Setting up this action and need a key?** BrowserBox will not start without one. Commercial is $119/seat/year. To try it first: $20/seat for 7 days with any email (refunded when you buy), or $5 for 14 days with a company domain. [**Get your product key**](https://browserbox.io/go/gh-browserbox-action-readme-key?to=truenas)
 
 Launch [BrowserBox](https://github.com/BrowserBox/BrowserBox) on a GitHub Actions runner and get back a usable login link.
 
@@ -8,7 +8,6 @@ This action is a thin wrapper around the existing BrowserBox CLI flows. It insta
 
 **Ephemeral Remote Browser:** This action allows you to run BrowserBox on GitHub runner infrastructure and get a public login link using `cf-run`, providing you with an ephemeral remote browser.
 
-BrowserBox requires a valid license key.
 
 On runners, the action defaults to a minimal runtime footprint:
 
