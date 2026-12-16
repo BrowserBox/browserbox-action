@@ -23,6 +23,8 @@ On runners, the action defaults to a minimal runtime footprint:
 - `tunnel: tor` (Onion address)
 - `tunnel: none` (Local runner only)
 
+**Cloudflare fault, checked 2026-12-16:** with the default `tunnel: cloudflare`, the login link may not open, showing "could not resolve host" or Cloudflare error 530. Reports began on 2026-12-15 and Cloudflare's [issue 1835](https://github.com/cloudflare/cloudflared/issues/1835) is still open. Until it is fixed, set `tunnel: tor` and open the link in Tor Browser, or set `tunnel: none` if only later steps in the same job need the browser.
+
 ## Quick start
 
 ```yaml
