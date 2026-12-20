@@ -21,7 +21,7 @@ Auth prerequisites:
 
 Common usage:
   scripts/publish-image.sh
-  BROWSERBOX_RELEASE_TAG=v21.1.9 scripts/publish-image.sh
+  BROWSERBOX_RELEASE_TAG=v21.1.10 scripts/publish-image.sh
   DRY_RUN=1 scripts/publish-image.sh
 
 Environment overrides:
