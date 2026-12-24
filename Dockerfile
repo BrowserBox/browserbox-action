@@ -10,14 +10,14 @@
 #
 # By default this installs the latest BrowserBox release at build time. Set
 # BBX_RELEASE_TAG to pin a release, for example:
-#   docker build --build-arg BBX_RELEASE_TAG=v21.1.10 -t browserbox:v21.1.10 .
+#   docker build --build-arg BBX_RELEASE_TAG=v21.2.1 -t browserbox:v21.2.1 .
 #
 # Publishing metadata can be stamped by CI, for example:
 #   docker build \
 #     --build-arg OCI_IMAGE_CREATED="$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
 #     --build-arg OCI_IMAGE_REVISION="$(git rev-parse HEAD)" \
-#     --build-arg OCI_IMAGE_VERSION="v21.1.10" \
-#     -t ghcr.io/browserbox/browserbox:v21.1.10 .
+#     --build-arg OCI_IMAGE_VERSION="v21.2.1" \
+#     -t ghcr.io/browserbox/browserbox:v21.2.1 .
 
 ARG BBX_IMAGE_PLATFORM=linux/amd64
 
